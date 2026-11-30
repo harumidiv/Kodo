@@ -38,6 +38,7 @@
 			inputFiles = (
 			);
 			isEditable = 1;
+			runOncePerArchitecture = 0;
 			outputFiles = (
 				"$(METAL_LIBRARY_OUTPUT_DIR)/$(INPUT_FILE_BASE).metallib",
 			);
@@ -51,6 +52,7 @@
 			inputFiles = (
 			);
 			isEditable = 1;
+			runOncePerArchitecture = 0;
 			outputFiles = (
 				"$(DERIVED_FILE_DIR)/$(INPUT_FILE_BASE).air",
 			);
